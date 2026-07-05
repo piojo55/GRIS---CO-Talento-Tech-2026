@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GRIS & CO. es una tienda online demo de moda masculina moderna con productos dinamicos, carrito de compras y contacto.">
+  <meta name="keywords" content="GRIS & CO, moda masculina, tienda online, carrito, productos">
+  <meta name="author" content="Octavio Cattoni">
+  <meta property="og:title" content="GRIS & CO. | Moda masculina moderna">
+  <meta property="og:description" content="Tienda online">
+  <meta property="og:type" content="website">
+  <title>GRIS & CO. | Moda masculina moderna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <script src="./js/app.js" defer></script>
+  <script src="./js/carrito.js" defer></script>
+  <script src="./js/main.js" defer></script>
+  <script src="./js/persona.js" defer></script>
+</head>
+<body>
+  <header id="inicio" class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <img src="./assets/img/gris-co-logo.svg" alt="Logo de GRIS & CO." class="brand-logo">
+      <span class="brand-name">GRIS & CO.</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegacion principal">
+      <ul class="nav-list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="./carrito.html">Carrito <span id="cartCount" class="cart-count" aria-live="polite">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Coleccion masculina</p>
+        <h1 id="hero-title">Estilo moderno para hombres que compran simple</h1>
+        <p>Prendas y accesorios de caracter sobrio, urbano y funcional para un publico masculino contemporaneo.</p>
+        <a class="primary-link" href="#productos">Ver productos</a>
+      </div>
+    </section>
+
+    <section id="productos" class="products-section" aria-labelledby="products-title">
+      <div class="section-heading">
+        <p class="eyebrow">Seleccion GRIS</p>
+        <h2 id="products-title">Productos</h2>
+      </div>
+      <p id="productsStatus" class="status-message" aria-live="polite">Cargando productos...</p>
+      <div id="productsContainer" class="products-list"></div>
+      <div class="load-more-wrapper">
+        <button id="loadMoreProducts" class="secondary-button" type="button">Mostrar mas productos</button>
+      </div>
+    </section>
+
+    <section id="resenas" class="reviews-section" aria-labelledby="reviews-title">
+      <div class="section-heading">
+        <p class="eyebrow">Experiencias</p>
+        <h2 id="reviews-title">Reseñas</h2>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <h3>Compra clara</h3>
+          <p>La compra es directa, clara y con una seleccion pensada para uso diario.</p>
+          <strong>- Martin L.</strong>
+        </article>
+        <article class="review-card">
+          <h3>Productos atractivos</h3>
+          <p>El catalogo tiene una estetica sobria y productos faciles de comparar.</p>
+          <strong>- Nicolas P.</strong>
+        </article>
+        <article class="review-card">
+          <h3>Buena experiencia</h3>
+          <p>Funciona bien en el celular y el pedido por WhatsApp es muy practico.</p>
+          <strong>- Lucas M.</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="video" class="media-section" aria-labelledby="media-title">
+      <div class="section-heading">
+        <h2 id="media-title">Inspiracion con estilo masculino</h2>
+      </div>
+      <div class="video-wrapper">
+        <video controls preload="metadata" aria-label="Video promocional de GRIS & CO.">
+          <source src="./assets/vid/sale.mp4" type="video/mp4">
+          Tu navegador no soporta la reproduccion de video.
+        </video>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact-section" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <p class="eyebrow">Contacto</p>
+        <h2 id="contact-title">Escribinos</h2>
+      </div>
+      <form id="contactForm" class="contact-form" action="https://formspree.io/f/xeebkblv" method="POST" novalidate>
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo electronico</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error-message"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error-message"></small>
+        </div>
+        <button class="submit-button" type="submit">Enviar mensaje</button>
+        <p id="formStatus" class="status-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Talento Tech - Proyecto de Desarrollo Web para Talento Tech 2026</p>
+    <p>2026 GRIS & CO. - Octavio Cattoni</p>
+  </footer>
+</body>
+</html>

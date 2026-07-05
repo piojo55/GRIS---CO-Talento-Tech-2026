@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carrito de compras de GRIS & CO. con edicion de cantidades y compra por WhatsApp.">
+  <meta name="keywords" content="GRIS & CO, carrito, moda masculina, whatsapp, tienda online, productos">
+  <meta name="author" content="Talento Tech">
+  <title>Carrito | GRIS & CO.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <script src="./js/app.js" defer></script>
+  <script src="./js/carrito.js" defer></script>
+  <script src="./js/main.js" defer></script>
+  <script src="./js/persona.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Ir al inicio">
+      <img src="./assets/img/gris-co-logo.svg" alt="Logo de GRIS & CO." class="brand-logo">
+      <span class="brand-name">GRIS & CO.</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegacion principal">
+      <ul class="nav-list">
+        <li><a href="./index.html#inicio">Inicio</a></li>
+        <li><a href="./index.html#productos">Productos</a></li>
+        <li><a href="./index.html#resenas">Reseñas</a></li>
+        <li><a href="./index.html#contacto">Contacto</a></li>
+        <li><a href="./carrito.html">Carrito <span id="cartCount" class="cart-count" aria-live="polite">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="carrito" class="cart-section cart-page" aria-labelledby="cart-title">
+      <div class="section-heading">
+        <p class="eyebrow">Compra</p>
+        <h1 id="cart-title">Carrito</h1>
+        <p>Revisa tus productos, ajusta cantidades y envia el pedido por WhatsApp.</p>
+        <a class="cart-button continue-shopping-button" href="./index.html#productos">Seguir comprando</a>
+      </div>
+      <div id="cartContainer" class="cart-panel" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Talento Tech - Proyecto de Desarrollo Web para Talento Tech 2026</p>
+    <p>2026 GRIS & CO. - Octavio Cattoni</p>
+  </footer>
+</body>
+</html>

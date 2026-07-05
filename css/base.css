@@ -1,0 +1,95 @@
+:root {
+  --color-primary: #111315;
+  --color-secondary: #2f353b;
+  --color-accent: #b98b5d;
+  --color-bg: #f2f0eb;
+  --color-surface: #ffffff;
+  --color-text: #1d2226;
+  --color-muted: #626a70;
+  --color-border: #d7d2c8;
+  --color-error: #9f2d20;
+  --shadow: 0 16px 34px rgba(17, 19, 21, 0.16);
+  --radius: 8px;
+  --font-main: "Inter", Arial, sans-serif;
+  --font-title: "Playfair Display", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--font-title);
+  line-height: 1.1;
+}
+
+h1 {
+  max-width: 720px;
+  margin-bottom: 1rem;
+  font-size: clamp(2.4rem, 6vw, 4.8rem);
+}
+
+h2 {
+  color: var(--color-primary);
+  font-size: 2.3rem;
+}
+
+.eyebrow {
+  margin-bottom: 0.6rem;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.status-message {
+  color: var(--color-muted);
+  font-weight: 700;
+}
+

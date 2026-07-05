@@ -1,0 +1,8 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">GRIS &amp; CO.</title>
+  <desc id="desc">Logo moderno para marca masculina GRIS &amp; CO.</desc>
+  <rect width="512" height="512" rx="64" fill="#101214"/>
+  <path d="M146 142H366V184H196V328H316V282H250V242H366V370H146V142Z" fill="#F4F1EA"/>
+  <path d="M139 406H373" stroke="#B98B5D" stroke-width="14" stroke-linecap="round"/>
+  <text x="256" y="444" text-anchor="middle" fill="#F4F1EA" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="7">GRIS &amp; CO.</text>
+</svg>
